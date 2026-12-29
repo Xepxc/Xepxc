@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://github.com/Xepxc">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:1B1440,75:0284C7,100:67D5FF&height=220&section=header&text=XEPXC&fontSize=76&fontColor=E0F7FF&fontAlignY=38&fontFamily=Arial%20Black&animation=fadeIn&desc=UI%20CUSTOMIZATION%20ENTHUSIAST&descSize=15&descAlignY=58&descColor=BAE6FD" width="100%" alt="Xepxc"/>
@@ -12,6 +12,8 @@
 
 ## 👋 Who am I?
 
+```json
+// xepxc.json
 {
   "name": "Xepxc",
   "role": "UI Customization Enthusiast",
@@ -22,6 +24,7 @@
   ],
   "philosophy": "Reimagining the look of familiar applications"
 }
+```
 
 Hi! I'm an enthusiast passionate about redesigning and customizing application interfaces. I enjoy experimenting with visual styles, changing the appearance of familiar applications, and creating tools that make customization easier.
 
